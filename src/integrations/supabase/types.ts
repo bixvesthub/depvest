@@ -16,17 +16,18 @@ export type Database = {
     Tables: {
       account_state: {
         Row: {
-          state: Json
+          state: NonNullable<Json>
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          state?: Json
+          state?: NonNullable<Json>
           updated_at?: string
           user_id: string
         }
         Update: {
-          state?: Json
+          state?: NonNullable<Json>
           updated_at?: string
           user_id?: string
         }
@@ -35,21 +36,22 @@ export type Database = {
       ledger_entries: {
         Row: {
           created_at: string
-          entry: Json
+          entry: NonNullable<Json>
           id: string
           reference: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          entry: Json
+          entry: NonNullable<Json>
           id?: string
           reference: string
           user_id: string
         }
         Update: {
           created_at?: string
-          entry?: Json
+          entry?: NonNullable<Json>
           id?: string
           reference?: string
           user_id?: string
@@ -67,6 +69,7 @@ export type Database = {
           risk_tolerance: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -98,6 +101,7 @@ export type Database = {
           user_id: string
           verified_at: string
         }
+        ComputedFields: never
         Insert: {
           address: string
           id?: string
